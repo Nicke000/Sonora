@@ -1,0 +1,188 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Palette -->
+    <Color x:Key="Bg0Color">#05080F</Color>
+    <Color x:Key="Bg1Color">#080D18</Color>
+    <Color x:Key="Bg2Color">#0C1422</Color>
+    <Color x:Key="CardColor">#111A2B</Color>
+    <Color x:Key="Card2Color">#162138</Color>
+    <Color x:Key="BorderColor">#1E2B44</Color>
+    <Color x:Key="TextColor">#F2F7FF</Color>
+    <Color x:Key="Text2Color">#B6C4DB</Color>
+    <Color x:Key="Text3Color">#8B9BB8</Color>
+    <Color x:Key="AccentColor">#22D3EE</Color>
+    <Color x:Key="Accent2Color">#8B5CF6</Color>
+    <Color x:Key="Accent3Color">#F472B6</Color>
+    <Color x:Key="SuccessColor">#34D399</Color>
+    <Color x:Key="WarningColor">#FBBF24</Color>
+    <Color x:Key="DangerColor">#F87171</Color>
+
+    <SolidColorBrush x:Key="Bg0Brush" Color="{StaticResource Bg0Color}" />
+    <SolidColorBrush x:Key="Bg1Brush" Color="{StaticResource Bg1Color}" />
+    <SolidColorBrush x:Key="Bg2Brush" Color="{StaticResource Bg2Color}" />
+    <SolidColorBrush x:Key="CardBrush" Color="{StaticResource CardColor}" />
+    <SolidColorBrush x:Key="Card2Brush" Color="{StaticResource Card2Color}" />
+    <SolidColorBrush x:Key="BorderBrushSoft" Color="#22304A" />
+    <SolidColorBrush x:Key="BorderBrushFaint" Color="#162136" />
+    <SolidColorBrush x:Key="TextBrush" Color="{StaticResource TextColor}" />
+    <SolidColorBrush x:Key="Text2Brush" Color="{StaticResource Text2Color}" />
+    <SolidColorBrush x:Key="Text3Brush" Color="{StaticResource Text3Color}" />
+    <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}" />
+    <SolidColorBrush x:Key="Accent2Brush" Color="{StaticResource Accent2Color}" />
+    <SolidColorBrush x:Key="Accent3Brush" Color="{StaticResource Accent3Color}" />
+    <SolidColorBrush x:Key="SuccessBrush" Color="{StaticResource SuccessColor}" />
+    <SolidColorBrush x:Key="WarningBrush" Color="{StaticResource WarningColor}" />
+    <SolidColorBrush x:Key="DangerBrush" Color="{StaticResource DangerColor}" />
+    <SolidColorBrush x:Key="OverlayBrush" Color="#C7050810" />
+    <SolidColorBrush x:Key="HoverBrush" Color="#14FFFFFF" />
+    <SolidColorBrush x:Key="PressedBrush" Color="#22FFFFFF" />
+
+    <!-- Theme-aware surfaces -->
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#0C1524" />
+    <SolidColorBrush x:Key="SurfaceAltBrush" Color="#0B1422" />
+    <SolidColorBrush x:Key="SurfaceRaisedBrush" Color="#101A2B" />
+    <SolidColorBrush x:Key="InsetBorderBrush" Color="#22304A" />
+    <SolidColorBrush x:Key="ChipBgBrush" Color="#101A2B" />
+    <SolidColorBrush x:Key="ChipBorderBrush" Color="#26364F" />
+    <SolidColorBrush x:Key="BadgeBgBrush" Color="#0F2C3E" />
+    <SolidColorBrush x:Key="BadgeBorderBrush" Color="#1B4A5E" />
+    <SolidColorBrush x:Key="WarningBgBrush" Color="#2A1F10" />
+    <SolidColorBrush x:Key="WarningBorderBrush" Color="#5C4520" />
+    <SolidColorBrush x:Key="TrackBrush" Color="#1A2740" />
+    <SolidColorBrush x:Key="ToastBgBrush" Color="#F20F1828" />
+    <SolidColorBrush x:Key="StatusBarBrush" Color="#080D17" />
+    <SolidColorBrush x:Key="ComboPopupBrush" Color="#0E1829" />
+    <SolidColorBrush x:Key="ComboHoverBrush" Color="#1A2942" />
+    <SolidColorBrush x:Key="ScrollThumbBrush" Color="#2A3B58" />
+    <SolidColorBrush x:Key="SelectedChipTextBrush" Color="#041018" />
+    <SolidColorBrush x:Key="PowerActiveBrush" Color="#123B4A" />
+    <Color x:Key="SurfaceRaisedColor">#101A2B</Color>
+    <Color x:Key="PowerActiveColor">#123B4A</Color>
+    <Color x:Key="BadgeBgColor">#0F2C3E</Color>
+
+    <!-- Surfaces -->
+    <LinearGradientBrush x:Key="WindowBackground" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#070B14" Offset="0" />
+        <GradientStop Color="#0A1220" Offset="0.45" />
+        <GradientStop Color="#080D18" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="SidebarBackground" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#0B1322" Offset="0" />
+        <GradientStop Color="#080D17" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="CardGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#141E31" Offset="0" />
+        <GradientStop Color="#0F1727" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="CardGradientHover" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#18243A" Offset="0" />
+        <GradientStop Color="#121C2F" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="AccentGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#22D3EE" Offset="0" />
+        <GradientStop Color="#7C8CF8" Offset="0.55" />
+        <GradientStop Color="#A78BFA" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="AccentGradientWarm" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#22D3EE" Offset="0" />
+        <GradientStop Color="#8B5CF6" Offset="0.55" />
+        <GradientStop Color="#F472B6" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="AccentGradientHorizontal" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#22D3EE" Offset="0" />
+        <GradientStop Color="#8B5CF6" Offset="0.55" />
+        <GradientStop Color="#F472B6" Offset="1" />
+    </LinearGradientBrush>
+
+    <RadialGradientBrush x:Key="AccentGlow" Center="0.5,0.5" GradientOrigin="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+        <GradientStop Color="#5522D3EE" Offset="0" />
+        <GradientStop Color="#008B5CF6" Offset="1" />
+    </RadialGradientBrush>
+
+    <LinearGradientBrush x:Key="MeterGradient" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#22D3EE" Offset="0" />
+        <GradientStop Color="#34D399" Offset="0.55" />
+        <GradientStop Color="#FBBF24" Offset="0.82" />
+        <GradientStop Color="#F87171" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="SpectrumGradient" StartPoint="0,1" EndPoint="0,0">
+        <GradientStop Color="#0E7490" Offset="0" />
+        <GradientStop Color="#22D3EE" Offset="0.45" />
+        <GradientStop Color="#8B5CF6" Offset="0.8" />
+        <GradientStop Color="#F472B6" Offset="1" />
+    </LinearGradientBrush>
+
+    <!-- Typography -->
+    <FontFamily x:Key="UiFont">Microsoft YaHei UI</FontFamily>
+    <FontFamily x:Key="DisplayFont">Segoe UI Variable Display, Microsoft YaHei UI</FontFamily>
+    <FontFamily x:Key="MonoFont">Cascadia Mono, Consolas, Microsoft YaHei UI</FontFamily>
+
+    <Style x:Key="H1" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{DynamicResource DisplayFont}" />
+        <Setter Property="FontSize" Value="34" />
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="Foreground" Value="{DynamicResource TextBrush}" />
+        <Setter Property="TextOptions.TextFormattingMode" Value="Ideal" />
+    </Style>
+
+    <Style x:Key="H2" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{DynamicResource DisplayFont}" />
+        <Setter Property="FontSize" Value="21" />
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="Foreground" Value="{DynamicResource TextBrush}" />
+    </Style>
+
+    <Style x:Key="H3" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="18" />
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="Foreground" Value="{DynamicResource TextBrush}" />
+    </Style>
+
+    <Style x:Key="Caption" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="14.5" />
+        <Setter Property="Foreground" Value="{DynamicResource Text2Brush}" />
+    </Style>
+
+    <Style x:Key="Muted" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="13" />
+        <Setter Property="Foreground" Value="{DynamicResource Text3Brush}" />
+    </Style>
+
+    <Style x:Key="MonoValue" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{DynamicResource MonoFont}" />
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="Foreground" Value="{DynamicResource Text2Brush}" />
+    </Style>
+
+    <!-- Card -->
+    <Style x:Key="Card" TargetType="Border">
+        <Setter Property="Background" Value="{DynamicResource CardGradient}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource BorderBrushSoft}" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="CornerRadius" Value="18" />
+        <Setter Property="Padding" Value="20" />
+        <Setter Property="SnapsToDevicePixels" Value="True" />
+    </Style>
+
+    <Style x:Key="InsetCard" TargetType="Border">
+        <Setter Property="Background" Value="#0C1422" />
+        <Setter Property="BorderBrush" Value="{DynamicResource BorderBrushFaint}" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="CornerRadius" Value="12" />
+        <Setter Property="Padding" Value="14" />
+    </Style>
+
+    <Style x:Key="Divider" TargetType="Border">
+        <Setter Property="Height" Value="1" />
+        <Setter Property="Background" Value="{DynamicResource BorderBrushFaint}" />
+    </Style>
+
+</ResourceDictionary>

@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+dist/
+publish/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local scratch / logs / settings
+_scratch/
+_scratch_*.png
+*.log
+*.wav
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store
